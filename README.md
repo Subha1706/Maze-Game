@@ -65,5 +65,5 @@ g++ -o maze_runner Main.cpp Game.cpp Maze.cpp Position.cpp Game.h Maze.h Positio
 
 ## 📬 Contact  
 For inquiries, reach out via:  
-🔗 **LinkedIn**: [Sri Ashritha P](https://www.linkedin.com/in/sri-ashritha-p-a5aa69294/)  
+🔗 **LinkedIn**: [Sri Ashritha P](https://www.linkedin.com/in/subhasree-yenigalla-5688a228a/)  
 
